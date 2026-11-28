@@ -1,4 +1,4 @@
-export const VERSION='1.1';
+export const VERSION='1.5.1';
 export const dateKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 export const add=(d,n)=>{let x=new Date(d+'T12:00:00');x.setDate(x.getDate()+n);return dateKey(x)};
 export const diff=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/86400000);
